@@ -1,0 +1,209 @@
+{
+ "courses": [
+  {
+   "slug": "basic-computer-course",
+   "name": "Basic Computer Course",
+   "section": "office",
+   "duration": "3 months",
+   "fee": 4500,
+   "topics": "Windows, typing, internet, MS Office basics",
+   "syllabus": "Computer basics: Parts of a computer, Windows, files and folders\nTyping: English typing practice for speed and accuracy\nMS Word: Letters, resumes, tables and printing\nMS Excel: Entering data, simple formulas and charts\nMS PowerPoint: Slides with text, pictures and simple effects\nInternet: Search, email, online forms and staying safe online"
+  },
+  {
+   "slug": "advanced-excel-and-ms-office",
+   "name": "Advanced Excel and MS Office",
+   "section": "office",
+   "duration": "2 months",
+   "fee": 4500,
+   "topics": "Formulas, pivot tables, charts, reports",
+   "syllabus": "Formulas: IF, SUMIFS, COUNTIFS, XLOOKUP, text and date functions\nClean data: Sort, filter, remove duplicates, data validation\nReports: Pivot tables, slicers and conditional formatting\nCharts: Choosing the right chart and building a dashboard\nWord and PowerPoint: Mail merge, styles and business presentations\nProject: A monthly sales report from raw data"
+  },
+  {
+   "slug": "tally-prime-with-gst",
+   "name": "Tally Prime with GST",
+   "section": "office",
+   "duration": "3 months",
+   "fee": 5000,
+   "topics": "Accounts, inventory, GST entries, reports",
+   "syllabus": "Accounting basics: Debit and credit, ledgers, groups and vouchers\nCompany setup: Creating a company, ledgers and opening balances\nDaily entries: Sales, purchase, receipt, payment, contra and journal\nInventory: Stock items, units, godowns and stock reports\nGST: Tax rates, GST invoices, input credit and GST reports\nFinal accounts: Bank reconciliation, trial balance, profit and loss, balance sheet"
+  },
+  {
+   "slug": "dca-6-months",
+   "name": "DCA, 6 months",
+   "section": "office",
+   "duration": "6 months",
+   "fee": 8000,
+   "topics": "Computer basics, MS Office, internet, Tally basics, practical projects",
+   "syllabus": "Computer basics: Hardware, software, Windows and file management\nTyping: Speed and accuracy practice\nMS Office: Word, Excel and PowerPoint\nInternet and online work: Email, forms, digital payments and safety\nTally basics: Ledgers, vouchers and simple reports\nProject: Office documents, an Excel report and a presentation"
+  },
+  {
+   "slug": "dca-1-year",
+   "name": "DCA, 1 year",
+   "section": "office",
+   "duration": "1 year",
+   "fee": 14000,
+   "topics": "Everything in the 6 month DCA, plus advanced Excel, Tally Prime with GST, design basics, a website and AI for office work",
+   "syllabus": "First 6 months: Everything in the 6 month DCA\nAdvanced Excel: Lookups, pivot tables and dashboards\nTally Prime with GST: Inventory, GST invoices and final accounts\nDesign basics: Canva and Photoshop for posters and cards\nCreate a website: HTML and CSS basics, then a WordPress site\nAI tools for office work: Writing, Excel help and presentations\nFinal project: A complete office project and a small website"
+  },
+  {
+   "slug": "digital-marketing-3-months",
+   "name": "Digital Marketing, 3 months",
+   "section": "design",
+   "duration": "3 months",
+   "fee": 12000,
+   "topics": "Social media, Google Ads, SEO, content and reports",
+   "syllabus": "Marketing basics: Customers, goals and planning a campaign\nSocial media: Facebook, Instagram and YouTube pages, posts and reels\nContent and design: Writing posts, Canva designs and AI writing help\nSEO: Keywords, page titles and a Google Business Profile\nPaid ads: First campaigns in Meta Ads and Google Ads\nReports: Reading reach, clicks, leads and cost\nProject: One month plan for a real or practice business"
+  },
+  {
+   "slug": "digital-marketing-6-months",
+   "name": "Digital Marketing, 6 months",
+   "section": "design",
+   "duration": "6 months",
+   "fee": 20000,
+   "topics": "Everything in the 3 month course, plus a WordPress site, advanced SEO and ads, analytics, WhatsApp marketing and freelancing",
+   "syllabus": "First 3 months: Everything in the 3 month course\nCreate a website: A WordPress site with landing pages and lead forms\nAdvanced SEO: Keyword research, on-page work, links and local search\nAdvanced ads: Audiences, retargeting, budgets and testing\nAnalytics: Google Analytics and Search Console\nWhatsApp and email marketing: Lists, permission, messages and follow-up\nAI for marketing: Ad ideas, images, videos and content calendars\nFreelancing: Portfolio, pricing, proposals and client reports\nFinal project: Plan and run a small campaign and present the results"
+  },
+  {
+   "slug": "artificial-intelligence-3-months",
+   "name": "Artificial Intelligence, 3 months",
+   "section": "design",
+   "duration": "3 months",
+   "fee": 15000,
+   "topics": "For beginners. Use ready AI tools for study, office work, posters and videos, and create static websites",
+   "syllabus": "AI basics: What AI can and cannot do, common words, free and paid plans\nWriting good prompts: Role, task, examples and format, improving an answer step by step\nAI assistants: ChatGPT, Claude, Google Gemini and Microsoft Copilot\nResearch and study: Perplexity and Gemini Notebook (earlier called NotebookLM), checking sources\nOffice work with AI: Letters, resumes, Excel formulas, reports, presentations in Gamma\nImages and design: Canva AI, Adobe Firefly and Gemini images for posters and social posts\nVoice and video: ElevenLabs voice-overs, captions and short reels in CapCut\nStatic websites with AI: What a static website is, planning pages, building with Wix or Hostinger AI builder, text, photos and contact details\nSafe and honest use: Checking facts, privacy, copyright and spotting deepfakes\nProject: One live static website of 3 to 5 pages and an AI-made poster and video for it"
+  },
+  {
+   "slug": "artificial-intelligence-6-months",
+   "name": "Artificial Intelligence, 6 months",
+   "section": "design",
+   "duration": "6 months",
+   "fee": 25000,
+   "topics": "For building with AI. Everything in the 3 month course, plus static and dynamic websites, an online shop, chatbots, automation and client work",
+   "syllabus": "First 3 months: Everything in the 3 month course\nStatic websites: Business and portfolio sites with Framer and AI-written HTML and CSS, changed with prompts\nStatic or dynamic: How they differ, cost and care, and which one a client needs\nDynamic websites with WordPress: Themes, plugins, blog, forms and content the owner can update, with AI help\nDynamic websites with Lovable: Login, saved form entries, a simple database and an admin page\nHTML and CSS with AI: Understand the code AI writes, fix mistakes and make it work on phones\nDomain and hosting: Buy a domain, connect it, publish, back up and add basic SEO\nOnline shop: Product pages, photos and descriptions made with AI\nAutomation: Connect forms, email and sheets with Zapier or n8n\nChatbots: A question and answer bot for a business website\nAI for marketing: Ads, content calendar, images and videos for a brand\nAI coding helpers: Introduction to GitHub Copilot and small apps built from prompts\nFreelancing with AI: Portfolio, pricing, client work and being open about AI use\nFinal project: One static website and one dynamic business website with a chatbot, shown to the class"
+  },
+  {
+   "slug": "html-and-css",
+   "name": "HTML and CSS",
+   "section": "dev",
+   "duration": "",
+   "fee": null,
+   "topics": "Build static websites that look right on phones and computers",
+   "syllabus": "Web basics: How a browser, a website and a server work together\nHTML: Headings, text, links, images, lists, tables and forms\nMeaningful pages: Correct tags, simple SEO and pages everyone can use\nCSS: Colours, fonts, spacing, borders and backgrounds\nLayout: Flexbox, Grid and pages that fit phones\nFinishing touches: Menus, buttons, hover effects and simple animation\nPublish: Put a static website online\nProject: A portfolio website of 4 to 5 pages"
+  },
+  {
+   "slug": "python",
+   "name": "Python",
+   "section": "dev",
+   "duration": "",
+   "fee": null,
+   "topics": "Programming from zero, databases, data work and automation",
+   "syllabus": "Python basics: Variables, conditions, loops and functions\nData: Lists, dictionaries, strings and working with files\nHandling errors: Reading error messages and fixing bugs\nClasses and modules: Organising bigger programs and using packages\nDatabase: Saving and reading records with SQL\nData work: Excel and CSV files with pandas, simple charts\nWeb with Python: A small website with Flask or Django\nAutomation: Scripts that rename files, read web data and send reports\nProject: A student record system or a data report"
+  },
+  {
+   "slug": "react",
+   "name": "React",
+   "section": "dev",
+   "duration": "",
+   "fee": null,
+   "topics": "Modern web apps with components, forms, login and APIs",
+   "syllabus": "JavaScript for React: Functions, arrays, modules, promises and API calls\nReact basics: Components, JSX, props and lists\nState and events: Forms, hooks and updating the page\nPages: Routing, layouts and protected pages\nWorking with an API: Loading, saving and showing errors\nStyling: CSS modules, Tailwind CSS and phone layouts\nGit and GitHub: Saving versions and working in a team\nPublish: Build the app and put it online\nProject: A shopping or task app with login"
+  },
+  {
+   "slug": "angular",
+   "name": "Angular",
+   "section": "dev",
+   "duration": "",
+   "fee": null,
+   "topics": "Business dashboards with TypeScript, forms and user roles",
+   "syllabus": "TypeScript: Types, classes, interfaces and modules\nAngular basics: Components, templates and data binding\nStructure: Services, dependency injection and routing\nForms: Reactive forms and checking what users enter\nWorking with an API: HttpClient, observables and signals\nLogin: Route guards and showing pages by user role\nTesting and build: Basic tests and publishing the app\nProject: An admin dashboard for a small business"
+  },
+  {
+   "slug": "dot-net-developer",
+   "name": ".NET Developer",
+   "section": "dev",
+   "duration": "",
+   "fee": null,
+   "topics": "C#, SQL Server, ASP.NET Core and Web API",
+   "syllabus": "C# basics: Variables, conditions, loops, methods and collections\nObject-oriented programming: Classes, inheritance and interfaces\nSQL Server: Tables, queries, joins and stored procedures\nASP.NET Core: MVC pages, forms and validation\nEntity Framework Core: Reading and saving data from code\nWeb API: Building an API and testing it\nLogin and roles: Secure sign-in and user permissions\nPublish: Deploy the application\nProject: A billing or school management system"
+  },
+  {
+   "slug": "full-stack-developer",
+   "name": "Full Stack Developer",
+   "section": "dev",
+   "duration": "",
+   "fee": null,
+   "topics": "Front end, back end, database and publishing a complete app",
+   "syllabus": "Front end: HTML, CSS, JavaScript and pages that fit phones\nReact: Components, state, routing and forms\nBack end: Node.js and Express, building an API\nDatabases: SQL and MongoDB, designing tables and collections\nLogin and security: Passwords, roles and protecting data\nGit and teamwork: GitHub, branches and code review\nTesting: Finding and fixing bugs before release\nPublish: Domain, hosting, environment settings and backups\nAI coding helpers: Using them well and checking what they write\nInterview practice: Portfolio, resume and common questions\nFinal project: A complete web app with login, database and admin panel"
+  },
+  {
+   "slug": "graphic-design",
+   "name": "Graphic Design",
+   "section": "design",
+   "duration": "4 months",
+   "fee": 10000,
+   "topics": "Photoshop, CorelDRAW, logos, print layouts",
+   "syllabus": "Design basics: Colour, type, spacing and layout\nPhotoshop: Photo editing, retouching and background removal\nCorelDRAW: Logos, visiting cards, banners and print files\nSocial media design: Posts and thumbnails, with Canva\nProject: Logo, card, poster and social posts for one brand"
+  },
+  {
+   "slug": "web-design",
+   "name": "Web Design",
+   "section": "design",
+   "duration": "6 months",
+   "fee": 12000,
+   "topics": "HTML, CSS, JavaScript basics, WordPress, websites with AI, one live project",
+   "syllabus": "Website basics: How websites, domains and hosting work\nHTML: Pages, headings, images, links, tables and forms\nCSS: Colours, layout, Flexbox, Grid and pages that fit phones\nJavaScript basics: Menus, sliders and form checks\nWordPress: Themes, plugins, pages, blog and contact forms\nWebsites with AI: Wix, Hostinger, Framer and Lovable, and improving what they make\nOnline shop: Products, cart and order pages with WooCommerce\nGo live: Domain, hosting, SSL, backup, speed and basic SEO\nProject: Three websites for your portfolio, one of them live"
+  },
+  {
+   "slug": "nanny-training-6-months",
+   "name": "Nanny Training, 6 months",
+   "section": "nanny",
+   "duration": "6 months",
+   "fee": 18000,
+   "topics": "For beginners. Child safety, hygiene, feeding, daily routine, play and first aid awareness",
+   "syllabus": "Role of a nanny: Duties, good habits, punctuality and respect for the family\nChild safety: Safe home, safe sleep, bathing safety and preventing falls and choking\nHygiene: Hand washing, bathing, nappy changing, clean bottles and clothes\nFeeding: Preparing bottles and simple meals, feeding times, food allergies to ask about\nDaily routine: Sleep, meals, play and a daily record for parents\nPlay and early learning: Songs, stories, toys and games by age\nFirst aid awareness: Common injuries, emergency numbers and when to call a doctor\nCommunication: Talking with parents and children politely\nPractical training: Supervised practice in the training room"
+  },
+  {
+   "slug": "nanny-training-1-year",
+   "name": "Nanny Training, 1 year",
+   "section": "nanny",
+   "duration": "1 year",
+   "fee": 30000,
+   "topics": "For full training. Everything in the 6 month course, plus newborn care, child growth, preschool activities, child protection, first aid practice and work skills",
+   "syllabus": "First 6 months: Everything in the 6 month course\nNewborn and infant care: Holding, burping, sleep and daily care of a baby, following the doctor's advice\nToddler care: Toilet training, meals, tantrums and safe outings\nChild growth: What children usually learn at each age and when to tell the parents\nPreschool activities: Early reading, counting, drawing and craft\nFood and nutrition: Weekly meal planning for young children\nChildren who need extra support: Patience, inclusion and following the family's plan\nFirst aid practice: Hands-on session with a qualified first aid trainer\nChild protection: Safe and unsafe touch, spotting signs of harm and whom to tell\nEnglish and phone skills: Everyday English, messages and video calls with parents\nWork skills: Resume, interview, work agreement and your rights at work\nLonger practical training: Supervised practice, a record book and a final assessment"
+  }
+ ],
+ "staff": [
+  {
+   "name": "Parbodh Kumar and Priya Sharma",
+   "role": "Founders and directors",
+   "about": "Run the centre."
+  },
+  {
+   "name": "Dilpreet Kaur",
+   "role": "Computer teacher",
+   "about": "Teaches the computer courses."
+  },
+  {
+   "name": "Rajeev",
+   "role": "Web and graphic designer",
+   "about": "Handles websites, logos and editing."
+  },
+  {
+   "name": "Dilpreet Kaur",
+   "role": "Computer operator",
+   "about": "Handles forms, printing and bookings."
+  },
+  {
+   "name": "Priya Sharma",
+   "role": "Nanny course trainer",
+   "about": "Teaches the nanny training courses."
+  }
+ ],
+ "settings": {
+  "phone": "+91 80546 35484",
+  "whatsapp": "+91 80546 35484",
+  "email": "skytrixsolution@gmail.com",
+  "address": "Shop No. 16, First Floor, above Sharma Sweet & Bakers,\nnext to Neelam Watch Co., opposite Dr Lal PathLabs,\nAliwal Road Chowk, Batala, Punjab 143505",
+  "timings": "Monday to Friday: 11 am to 7 pm\nSaturday: 11 am to 6 pm\nSunday: closed"
+ }
+}
