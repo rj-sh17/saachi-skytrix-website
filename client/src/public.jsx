@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLocation, useParams } from 'react-router';
 import { Cap, Centre, Certificate, Desk, Laptop, Nanny as NannyArt, Target } from './art.jsx';
 import { LPU, MAPS, SECTIONS, SERVICES } from './content.js';
@@ -42,6 +42,21 @@ function Enquiry({ title, fields, about, message, button = 'Send enquiry', id })
   </form>;
 }
 
+/* Reviews are added in Admin, Reviews. The section stays hidden until there is one. */
+const Star = ({ on }) => <svg viewBox="0 0 24 24" aria-hidden="true" className={on ? 'on' : undefined}><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.7-6-3.3-6 3.3 1.3-6.7-5-4.7 6.8-.8z" /></svg>;
+function Reviews() {
+  const { reviews = [] } = useSite(), list = useRef(null);
+  const [at, setAt] = useState({ start: true, end: true });
+  const look = () => { const e = list.current; if (e) setAt({ start: e.scrollLeft < 4, end: e.scrollLeft + e.clientWidth > e.scrollWidth - 4 }); };
+  useEffect(() => { look(); addEventListener('resize', look); return () => removeEventListener('resize', look); }, [reviews.length]);
+  if (!reviews.length) return null;
+  const move = way => { const e = list.current, step = e.firstElementChild.offsetWidth + 20; e.scrollBy({ left: way * step * Math.max(1, Math.floor(e.clientWidth / step)), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  return <section className="band" id="reviews"><div className="in"><div className="rvh"><h2>What our students and customers say</h2>
+    {!(at.start && at.end) && <div className="row"><button type="button" aria-label="Previous reviews" disabled={at.start} onClick={() => move(-1)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" aria-label="Next reviews" disabled={at.end} onClick={() => move(1)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div>}</div>
+    <ul className="rv" ref={list} onScroll={look} tabIndex={0} aria-label="Reviews. Scroll sideways to read more">{reviews.map(r => <li key={r.id}><span className="stars" role="img" aria-label={`${r.stars} out of 5 stars`}>{[1, 2, 3, 4, 5].map(n => <Star key={n} on={n <= r.stars} />)}</span><p>{r.body}</p><div><b>{r.name}</b>{r.about}</div></li>)}</ul>
+    <p style={{ margin: '22px 0 0' }}><a className="btn" href={MAPS.reviews} target="_blank" rel="noopener">See us on Google</a></p></div></section>;
+}
+
 export function Home() {
   const d = useSite(), left = lpuDays(d);
   const featured = ['basic-computer-course', 'advanced-excel-and-ms-office', 'tally-prime-with-gst', 'dca-6-months', 'digital-marketing-3-months', 'artificial-intelligence-3-months'];
@@ -61,6 +76,7 @@ export function Home() {
       <div><ul>{dev.map(c => <li key={c.id}><a href={'/courses/' + c.slug} style={{ display: 'block', padding: '16px 0', color: '#fff', textDecoration: 'none' }}><b>{c.name}</b>{c.topics}</a></li>)}</ul><p style={{ margin: '24px 0 0' }}><a className="btn p" href="/courses#dev">See programming courses</a></p></div></div></section>
     <section className="band tint"><div className="in"><h2>Get your work done here too</h2><p>Walk in with your documents or files. These services are open to everyone, not only students.</p>
       <ul className="sv">{SERVICES.filter(s => !/^(Computer courses|LPU|Nanny)/.test(s[0])).map((s, i) => <li key={s[0]}><span style={{ background: '#fff', borderColor: tones[(i + (i > 3 ? 2 : 0)) % 4] }}><Icon d={s[3]} /></span><h3><a href="/services">{s[0]}</a></h3><p>{s[1]}</p></li>)}</ul></div></section>
+    <Reviews />
     <section className="band deep"><div className="in"><h2>How to join a course</h2><ol className="join">{[['Send an enquiry', 'Use WhatsApp or the form. Tell us which course you want.'], ['Visit the centre', 'See the lab, meet your teacher and choose a batch.'], ['Start your classes', 'Follow your attendance, fees and results in the student portal.']].map(x => <li key={x[0]}><h3>{x[0]}</h3><p>{x[1]}</p></li>)}<Target /></ol>
       <div className="why">{[['Practical teaching', 'You learn by doing the work yourself in every class.'], ['Records you can see', 'Fee receipts, marks and study material are in one place.'], ['Certificates anyone can check', 'Employers can confirm yours with the code printed on it.']].map(x => <div key={x[0]}><h3>{x[0]}</h3><p>{x[1]}</p></div>)}</div></div></section>
     <section className="band"><div className="in chk"><Certificate /><div><h2>Check a certificate</h2><p>Enter the code printed on the certificate to see if it is genuine.</p>

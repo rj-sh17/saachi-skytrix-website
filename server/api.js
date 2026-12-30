@@ -23,14 +23,15 @@ api.use(loadUser);
 /* ---------- Public ---------- */
 
 export async function publicData() {
-  const [courses, staff, photos, settings] = await Promise.all([
+  const [courses, staff, photos, reviews, settings] = await Promise.all([
     q('SELECT id,slug,name,section,duration,fee,topics,syllabus FROM courses ORDER BY sort,id'),
     q('SELECT id,name,role,about FROM staff ORDER BY sort,id'),
     q('SELECT id,caption FROM photos ORDER BY id DESC'),
+    q('SELECT id,name,stars,about,body FROM reviews ORDER BY id DESC LIMIT 30'),
     q("SELECT k,v FROM settings WHERE k <> 'seeded'"),
   ]);
   // The Google tag can be changed or emptied in Admin, Contact details.
-  return { today: today(), courses, staff, photos, site: { google_tag: 'GTM-MD4KPKZB', ...Object.fromEntries(settings.map(s => [s.k, s.v])) } };
+  return { today: today(), courses, staff, photos, reviews, site: { google_tag: 'GTM-MD4KPKZB', ...Object.fromEntries(settings.map(s => [s.k, s.v])) } };
 }
 api.get('/public', async (_req, res) => res.json(await publicData()));
 
@@ -152,6 +153,7 @@ const TABLES = {
   notices: { fields: { title: text('a title', 160), body: text('the details', 5000), posted_on: date('date') }, list: 'SELECT * FROM notices ORDER BY posted_on DESC, id DESC' },
   materials: { fields: { title: text('a title', 160), course_id: id, body: text('the content', 20000) }, list: 'SELECT m.*, c.name AS course FROM materials m JOIN courses c ON c.id=m.course_id ORDER BY m.id DESC' },
   staff: { fields: { name: text('the name', 160), role: text('the role', 120), about: text('a short description', 500) }, list: 'SELECT * FROM staff ORDER BY sort,id' },
+  reviews: { fields: { name: text('the name', 120), stars: whole('the stars', 1, 5), about: text('the course or service', 120, { optional: true }), body: text('the review', 1000) }, list: 'SELECT * FROM reviews ORDER BY id DESC' },
 };
 const table = req => { if (!Object.hasOwn(TABLES, req.params.table)) throw new Fail(404, 'Not found.'); return TABLES[req.params.table]; };
 
